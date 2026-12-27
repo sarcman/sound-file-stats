@@ -1,19 +1,19 @@
-<p align="center"><img src=".github/icon.png" width="160" alt="Sound File Stats icon"></p>
+<p align="center"><img src=".github/icon.png" width="160" alt="SoundFile Stats icon"></p>
 
-# Sound File Stats
+# SoundFile Stats
 
-A small window that shows the waveform of an audiofile, its stats, and plays it. Made for listening through folders of sounds quickly.
+A small window that shows the waveform of a sound file, its stats, and plays it. Made for listening through folders of sounds quickly.
 
-<p align="center"><img src=".github/screenshot.png" width="720" alt="Sound File Stats window"></p>
+<p align="center"><img src=".github/screenshot.png" width="720" alt="SoundFile Stats window"></p>
 
 ## Download
 
-- **[Sound-File-Stats-Mac.zip](https://github.com/sarcman/sound-file-stats/raw/main/downloads/Sound-File-Stats-Mac.zip)**: Apple Silicon and Intel, macOS 13 or later. 
+- **[SoundFile-Stats-Mac.zip](https://github.com/sarcman/sound-file-stats/raw/main/downloads/SoundFile-Stats-Mac.zip)**: Apple Silicon and Intel, macOS 13 or later. 
 Nothing else to install.
 
 ## Install
 
-1. Unzip it and drag **Sound File Stats** to your Applications folder.
+1. Unzip it and drag **SoundFile Stats** to your Applications folder.
 2. Double-click it. The first time, macOS blocks it because it isn't signed by Apple: click **Done**.
 3. Open **System Settings > Privacy & Security**, scroll down and click **Open Anyway**.
 4. When it asks to control Finder, click **Allow**. This is how it sees the file you select.
